@@ -72,6 +72,20 @@
 // console.log(arr);
 
 
-let a = ["a","b","c"];
-console.log(a.splice(1,1,"Baccha"))
-console.log(a);
+// let a = ["a","b","c"];
+// console.log(a.splice(1,1,"Baccha"))
+// console.log(a);
+
+const products = [
+  { name: 'Laptop', price: 1000, tags: ['electronics'] },
+  { name: 'Shirt', price: 50, tags: ['clothing'] },
+  { name: 'Phone', price: 500, tags: ['electronics'] }
+];
+
+// // Find total price of electronics only
+// const totalElectronicsCost = products
+//   .filter(p => p.tags.includes('electronics')) // 1. Filter electronics
+//   .map(p => p.price)                           // 2. Extract prices: [1000, 500]
+//   .reduce((sum, price) => sum + price, 0);     // 3. Sum them up
+
+// console.log(totalElectronicsCost); // 1500

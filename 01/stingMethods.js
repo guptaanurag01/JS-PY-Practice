@@ -21,7 +21,7 @@
 
 
 // let str = "Mumbai 4001";
-// console.log(str.replace("Mumbai", "navi Mumbai"));
+// console.log(str.replace("Mumbai", "Navi Mumbai"));
 
 
 // let str = "Wlc! to Mumbai";

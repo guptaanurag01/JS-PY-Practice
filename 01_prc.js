@@ -142,4 +142,49 @@ const result2 = Object.keys(Persons)
   .filter(name => Persons[name] >= 18)
   .sort((a, b) => a.slice(-1).localeCompare(b.slice(-1)));
 
-console.log(result2);
+// console.log(result2);
+
+
+
+
+
+
+
+// // // // // // // // // // // // // // // // // //
+// // // // // //  Consistent hashing / // // // // // //
+// // // // // // // // // // // // // // // // // //
+const crypto = require("crypto");
+
+function hash(value) {
+  const h = crypto.createHash("md5").update(value).digest("hex");
+  return parseInt(h.substring(0, 8), 16) % 1000;
+}
+
+const servers = ["ServerA", "ServerB", "ServerC"];
+const ring = [];
+
+servers.forEach((s) => {
+  const h = hash(s);
+  console.log(`${s} hash = ${h}`);
+  ring.push({ server: s, hash: h });
+});
+
+ring.sort((a, b) => a.hash - b.hash);
+
+console.log("---------------");
+
+const keys = ["user1", "user2", "user3", "user4", "user5"];
+
+keys.forEach((k) => {
+  const keyHash = hash(k);
+  console.log(`Key ${k} hash = ${keyHash}`);
+
+  let target = ring.find((n) => keyHash <= n.hash);
+
+  if (!target) {
+    target = ring[0];
+  }
+
+  console.log(`${k} -> ${target.server}`);
+});
+
