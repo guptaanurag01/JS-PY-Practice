@@ -62,8 +62,16 @@
 // function flattenArrayModern(arr) {
 //   return arr.flat(Infinity);
 // }
-// const nestedArr = [1, [2, [3, 4]], 5, [6, 7]];
+// const nestedArr = [1, [2, [3, 4]], 5, [6,[4], 7]];
 // console.log(flattenArrayModern(nestedArr)); // Output: [1, 2, 3, 4, 5, 6, 7]
+
+
+
+
+// const nestedArr = [1, [2, [3, 4]], 5, [6,[4], 7]];
+// console.log(nestedArr.flat()); // Output: [1, 2, 3, 4, 5, 6, 7]
+// console.log(nestedArr.flat(2)); // Output: [1, 2, 3, 4, 5, 6, 7]
+// console.log(nestedArr.flat(Infinity)); // Output: [1, 2, 3, 4, 5, 6, 7]
 
 
 // function flattenArrayRecursive(arr) {
@@ -138,14 +146,15 @@ const Persons = {
 // console.log(result2);
 
 
-const result2 = Object.keys(Persons)
-  .filter(name => Persons[name] >= 18)
-  .sort((a, b) => a.slice(-1).localeCompare(b.slice(-1)));
+// const result2 = Object.keys(Persons)
+//   .filter(name => Persons[name] >= 18)
+//   .sort((a, b) => a.slice(-1).localeCompare(b.slice(-1)));
 
 // console.log(result2);
 
 
 
+<<<<<<< HEAD
 
 
 
@@ -188,3 +197,25 @@ keys.forEach((k) => {
   console.log(`${k} -> ${target.server}`);
 });
 
+=======
+// // Find the largest number.
+// const findLargestNumbers = (numbers) => {
+//   let largestNumber = numbers[0];
+//   for(const larg of numbers){
+//     if(larg > largestNumber){
+//       largestNumber = larg;
+//     }
+//   }
+//   return largestNumber;
+// }
+// console.log(findLargestNumbers([1, 2, 3, 4, 5, 6, 7, 8, 9]));
+
+
+const largestNumber = (numbers) => numbers.reduce((largestNumber, currentNumber) => currentNumber > largestNumber ? currentNumber : largestNumber);
+console.log(largestNumber([1, 2, 3, 4, 5, 6, 7, 8, 9]));
+
+// const findLargestNumbers = (numbers) => {
+//   return Math.max(...numbers);
+// }
+// console.log(findLargestNumbers(1,2,3,4,5,6,7,8,9));
+>>>>>>> 48eddba0e626dce4db1c3c74abcc37d3c4b2ec3e

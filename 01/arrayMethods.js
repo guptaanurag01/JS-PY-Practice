@@ -39,10 +39,17 @@
 // let arr = [1, [2,3], [4,5]];
 // console.log(arr.flat());
 
+
 // let arr = [1, 2, 3, 4, 5];
-// console.log(arr.flatMap(x => [x * 2]));
+// console.log(arr.flatMap(x => [x, x * 2]));
+
+// console.log(arr.map(x => [x, x * 2]))
 // console.log(Array.isArray(arr));
 // console.log(arr.copyWithin(0, 2));
+
+// const arr = [1, 2, 3];
+// const result = arr.map(x => [x, x * 2]);
+// console.log(result);
 
 // let arr = ["a", "b", "c"];
 // let iterator = arr.values();
@@ -74,6 +81,7 @@
 
 // let a = ["a","b","c"];
 // console.log(a.splice(1,1,"Baccha"))
+<<<<<<< HEAD
 // console.log(a);
 
 const products = [
@@ -89,3 +97,6 @@ const products = [
 //   .reduce((sum, price) => sum + price, 0);     // 3. Sum them up
 
 // console.log(totalElectronicsCost); // 1500
+=======
+// console.log(a);
+>>>>>>> 48eddba0e626dce4db1c3c74abcc37d3c4b2ec3e

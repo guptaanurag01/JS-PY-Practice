@@ -25,6 +25,7 @@
 //   return n * n;
 //
 
+<<<<<<< HEAD
 // let a = 5 + 5;
 // console.log(a)
 // let ab = "5" + "5";
@@ -40,10 +41,25 @@
 //     console.log(x); // undefined
 //     x = "local value";
 // })();
+=======
+
+// // Print Hello Without using any loop.
+// function printHello(n) {
+//   if (n === 0) return;
+//   console.log("Hello");
+//   printHello(n - 1);
+// }
+// printHello(10);
+
+// Array(10).fill().forEach(() => console.log("Hello"));
+
+// console.log("Hello\n".repeat(10));
+>>>>>>> 48eddba0e626dce4db1c3c74abcc37d3c4b2ec3e
 
 
 
 
+<<<<<<< HEAD
 // const my_arr = ["a", "b", "c", "d", "e"];
 // my_arr.push("JS")
 // my_arr[1] = "JS"
@@ -64,3 +80,11 @@
 // console.log("Hello World".toUpperCase());
 // const home = "c:\\temp";
 // console.log(home);
+=======
+
+function printHello(n, current = 1) {
+  if (current >= n) return;
+  console.log(`Hello ${current}`); printHello(n, current + 1);
+}
+printHello(10);
+>>>>>>> 48eddba0e626dce4db1c3c74abcc37d3c4b2ec3e
